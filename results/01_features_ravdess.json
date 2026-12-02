@@ -1,0 +1,59 @@
+{
+  "dataset": "ravdess",
+  "created": "2026-11-18T13:55:28",
+  "n_utterances_total": 60,
+  "n_utterances_4class": 28,
+  "label_counts": {
+    "happy": 8,
+    "sad": 8,
+    "angry": 8,
+    "neutral": 4
+  },
+  "speakers": [
+    "Actor_01"
+  ],
+  "features": {
+    "egemaps": {
+      "n": 28,
+      "dim": 88,
+      "failures": 0
+    },
+    "hubert": {
+      "n": 28,
+      "shape_per_utt": [
+        13,
+        768
+      ],
+      "failures": 0
+    },
+    "blendshapes": {
+      "n": 28,
+      "dim": 105,
+      "failures": 0,
+      "no_face_any_frame": 0,
+      "face_ratio_mean": 1.0
+    }
+  },
+  "params": {
+    "sample_rate": 16000,
+    "video_fps_sampled": 5,
+    "ssl_model": "facebook/hubert-base-ls960",
+    "seed": 42,
+    "limit": null
+  },
+  "timings_s": {
+    "egemaps_s": 0.0,
+    "ssl_s": 0.0,
+    "video_s": 0.0
+  },
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "opensmile": "2.6.0",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.23.0",
+    "mediapipe": "1.2.3",
+    "cv2": "5.0.0"
+  }
+}

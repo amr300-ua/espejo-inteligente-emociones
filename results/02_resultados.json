@@ -1,0 +1,1076 @@
+{
+  "created": "2026-11-30T14:07:46",
+  "protocol": "10-fold leave-one-speaker-out; hyper-parameters, HuBERT layer, normalisation and fusion weight chosen on the validation speaker (dialogue partner); test speaker only for the final metrics",
+  "classifier": "LogisticRegression(class_weight='balanced')",
+  "face_min": 0.5,
+  "models": {
+    "Clase mayoritaria": {
+      "modality": "base",
+      "summary": {
+        "UA": {
+          "mean": 0.25,
+          "std": 0.0
+        },
+        "macro_F1": {
+          "mean": 0.11088362647214305,
+          "std": 0.02406376173475245
+        },
+        "weighted_F1": {
+          "mean": 0.13515361302650453,
+          "std": 0.062340892742658464
+        },
+        "WA": {
+          "mean": 0.2893440594575384,
+          "std": 0.07894683846828503
+        }
+      },
+      "per_fold": [
+        {
+          "fold": 1,
+          "test_speaker": "Ses01_F",
+          "UA": 0.25,
+          "macro_F1": 0.1,
+          "weighted_F1": 0.1,
+          "WA": 0.25,
+          "val_UA": 0.25,
+          "param_class": "happy"
+        },
+        {
+          "fold": 2,
+          "test_speaker": "Ses01_M",
+          "UA": 0.25,
+          "macro_F1": 0.10384068278805121,
+          "weighted_F1": 0.10887425268980594,
+          "WA": 0.2621184919210054,
+          "val_UA": 0.25,
+          "param_class": "happy"
+        },
+        {
+          "fold": 3,
+          "test_speaker": "Ses02_F",
+          "UA": 0.25,
+          "macro_F1": 0.10957792207792208,
+          "weighted_F1": 0.12301887301887303,
+          "WA": 0.2806652806652807,
+          "val_UA": 0.25,
+          "param_class": "neutral"
+        },
+        {
+          "fold": 4,
+          "test_speaker": "Ses02_M",
+          "UA": 0.25,
+          "macro_F1": 0.14759427828348504,
+          "weighted_F1": 0.24726126324982367,
+          "WA": 0.4188191881918819,
+          "val_UA": 0.25,
+          "param_class": "neutral"
+        },
+        {
+          "fold": 5,
+          "test_speaker": "Ses03_F",
+          "UA": 0.25,
+          "macro_F1": 0.09969325153374232,
+          "weighted_F1": 0.09931128505277013,
+          "WA": 0.24904214559386972,
+          "val_UA": 0.25,
+          "param_class": "neutral"
+        },
+        {
+          "fold": 6,
+          "test_speaker": "Ses03_M",
+          "UA": 0.25,
+          "macro_F1": 0.115995115995116,
+          "weighted_F1": 0.14015308132955193,
+          "WA": 0.302066772655008,
+          "val_UA": 0.25,
+          "param_class": "neutral"
+        },
+        {
+          "fold": 7,
+          "test_speaker": "Ses04_F",
+          "UA": 0.25,
+          "macro_F1": 0.06291390728476821,
+          "weighted_F1": 0.03622315873971503,
+          "WA": 0.14393939393939395,
+          "val_UA": 0.25,
+          "param_class": "neutral"
+        },
+        {
+          "fold": 8,
+          "test_speaker": "Ses04_M",
+          "UA": 0.25,
+          "macro_F1": 0.13284671532846715,
+          "weighted_F1": 0.19227119037599222,
+          "WA": 0.36182902584493043,
+          "val_UA": 0.25,
+          "param_class": "neutral"
+        },
+        {
+          "fold": 9,
+          "test_speaker": "Ses05_F",
+          "UA": 0.25,
+          "macro_F1": 0.13625154130702835,
+          "weighted_F1": 0.20414637714476788,
+          "WA": 0.37457627118644066,
+          "val_UA": 0.25,
+          "param_class": "neutral"
+        },
+        {
+          "fold": 10,
+          "test_speaker": "Ses05_M",
+          "UA": 0.25,
+          "macro_F1": 0.10012285012285012,
+          "weighted_F1": 0.10027664866374543,
+          "WA": 0.250384024577573,
+          "val_UA": 0.25,
+          "param_class": "neutral"
+        }
+      ]
+    },
+    "eGeMAPS + LR (base)": {
+      "modality": "base",
+      "summary": {
+        "UA": {
+          "mean": 0.5838860974868083,
+          "std": 0.0356932088810023
+        },
+        "macro_F1": {
+          "mean": 0.5453390889252048,
+          "std": 0.029408253063747322
+        },
+        "weighted_F1": {
+          "mean": 0.5380398449419005,
+          "std": 0.04046670473520254
+        },
+        "WA": {
+          "mean": 0.5425815656425665,
+          "std": 0.03426571119332755
+        }
+      },
+      "per_fold": [
+        {
+          "fold": 1,
+          "test_speaker": "Ses01_F",
+          "UA": 0.6011312204921228,
+          "macro_F1": 0.5677487177736323,
+          "weighted_F1": 0.5632764193509944,
+          "WA": 0.5643939393939394,
+          "val_UA": 0.6064525573161618,
+          "param_norm": "speaker",
+          "param_C": 0.01
+        },
+        {
+          "fold": 2,
+          "test_speaker": "Ses01_M",
+          "UA": 0.6064525573161618,
+          "macro_F1": 0.5467301938288911,
+          "weighted_F1": 0.5282916115245643,
+          "WA": 0.5439856373429084,
+          "val_UA": 0.6011312204921228,
+          "param_norm": "speaker",
+          "param_C": 0.01
+        },
+        {
+          "fold": 3,
+          "test_speaker": "Ses02_F",
+          "UA": 0.6108646785736999,
+          "macro_F1": 0.5948155785062603,
+          "weighted_F1": 0.600098652754143,
+          "WA": 0.6008316008316008,
+          "val_UA": 0.6464215029049352,
+          "param_norm": "speaker",
+          "param_C": 0.001
+        },
+        {
+          "fold": 4,
+          "test_speaker": "Ses02_M",
+          "UA": 0.6182641530084548,
+          "macro_F1": 0.5557306225329915,
+          "weighted_F1": 0.5459859580509031,
+          "WA": 0.5479704797047971,
+          "val_UA": 0.6598847362622977,
+          "param_norm": "speaker",
+          "param_C": 0.1
+        },
+        {
+          "fold": 5,
+          "test_speaker": "Ses03_F",
+          "UA": 0.5580528238508206,
+          "macro_F1": 0.5491141001462447,
+          "weighted_F1": 0.5539962047380591,
+          "WA": 0.553639846743295,
+          "val_UA": 0.5573003454582401,
+          "param_norm": "speaker",
+          "param_C": 0.1
+        },
+        {
+          "fold": 6,
+          "test_speaker": "Ses03_M",
+          "UA": 0.5101383504947795,
+          "macro_F1": 0.5050216594725121,
+          "weighted_F1": 0.4990966645356377,
+          "WA": 0.5007949125596184,
+          "val_UA": 0.5689644077642529,
+          "param_norm": "global",
+          "param_C": 1.0
+        },
+        {
+          "fold": 7,
+          "test_speaker": "Ses04_F",
+          "UA": 0.6266166804512078,
+          "macro_F1": 0.5551614719907493,
+          "weighted_F1": 0.5685271035857967,
+          "WA": 0.5625,
+          "val_UA": 0.577318273865926,
+          "param_norm": "speaker",
+          "param_C": 0.01
+        },
+        {
+          "fold": 8,
+          "test_speaker": "Ses04_M",
+          "UA": 0.577318273865926,
+          "macro_F1": 0.5588539556178385,
+          "weighted_F1": 0.5511482527584991,
+          "WA": 0.5487077534791253,
+          "val_UA": 0.6266166804512078,
+          "param_norm": "speaker",
+          "param_C": 0.01
+        },
+        {
+          "fold": 9,
+          "test_speaker": "Ses05_F",
+          "UA": 0.5705813794049088,
+          "macro_F1": 0.5227986144875739,
+          "weighted_F1": 0.5131874612126188,
+          "WA": 0.523728813559322,
+          "val_UA": 0.5943596226804984,
+          "param_norm": "speaker",
+          "param_C": 1.0
+        },
+        {
+          "fold": 10,
+          "test_speaker": "Ses05_M",
+          "UA": 0.5594408574100013,
+          "macro_F1": 0.4974159748953552,
+          "weighted_F1": 0.4567901209077888,
+          "WA": 0.4792626728110599,
+          "val_UA": 0.5998888505131569,
+          "param_norm": "global",
+          "param_C": 0.0003
+        }
+      ]
+    },
+    "HuBERT + LR": {
+      "modality": "audio",
+      "summary": {
+        "UA": {
+          "mean": 0.669063228615397,
+          "std": 0.018585593756432525
+        },
+        "macro_F1": {
+          "mean": 0.6403959552316125,
+          "std": 0.01794175012843671
+        },
+        "weighted_F1": {
+          "mean": 0.6388824846967258,
+          "std": 0.02223251002262938
+        },
+        "WA": {
+          "mean": 0.6391974741904578,
+          "std": 0.020705983362942305
+        }
+      },
+      "per_fold": [
+        {
+          "fold": 1,
+          "test_speaker": "Ses01_F",
+          "UA": 0.6868621144936935,
+          "macro_F1": 0.6682989645965998,
+          "weighted_F1": 0.6753315029047301,
+          "WA": 0.6704545454545454,
+          "val_UA": 0.7140907097944418,
+          "param_norm": "speaker",
+          "param_layer": 6,
+          "param_C": 0.01
+        },
+        {
+          "fold": 2,
+          "test_speaker": "Ses01_M",
+          "UA": 0.6618834245260959,
+          "macro_F1": 0.6515618021519595,
+          "weighted_F1": 0.6409769303531038,
+          "WA": 0.6409335727109515,
+          "val_UA": 0.7161623881548693,
+          "param_norm": "global",
+          "param_layer": 5,
+          "param_C": 0.003
+        },
+        {
+          "fold": 3,
+          "test_speaker": "Ses02_F",
+          "UA": 0.6890798433464409,
+          "macro_F1": 0.662738164391519,
+          "weighted_F1": 0.6609943264575853,
+          "WA": 0.6611226611226612,
+          "val_UA": 0.733561692250162,
+          "param_norm": "speaker",
+          "param_layer": 7,
+          "param_C": 0.01
+        },
+        {
+          "fold": 4,
+          "test_speaker": "Ses02_M",
+          "UA": 0.6902419031201832,
+          "macro_F1": 0.6216827805230042,
+          "weighted_F1": 0.6018977175949364,
+          "WA": 0.6088560885608856,
+          "val_UA": 0.7245990065429094,
+          "param_norm": "speaker",
+          "param_layer": 5,
+          "param_C": 0.03
+        },
+        {
+          "fold": 5,
+          "test_speaker": "Ses03_F",
+          "UA": 0.6603294593898266,
+          "macro_F1": 0.6497524242647621,
+          "weighted_F1": 0.6516628817979092,
+          "WA": 0.6609195402298851,
+          "val_UA": 0.6739874510943797,
+          "param_norm": "global",
+          "param_layer": 10,
+          "param_C": 0.01
+        },
+        {
+          "fold": 6,
+          "test_speaker": "Ses03_M",
+          "UA": 0.6407377063939356,
+          "macro_F1": 0.632901791593245,
+          "weighted_F1": 0.6312822714674619,
+          "WA": 0.6343402225755167,
+          "val_UA": 0.6611230749786109,
+          "param_norm": "global",
+          "param_layer": 12,
+          "param_C": 0.01
+        },
+        {
+          "fold": 7,
+          "test_speaker": "Ses04_F",
+          "UA": 0.6846834769052046,
+          "macro_F1": 0.6255741980691373,
+          "weighted_F1": 0.6507655777645656,
+          "WA": 0.6382575757575758,
+          "val_UA": 0.6738357939386003,
+          "param_norm": "speaker",
+          "param_layer": 10,
+          "param_C": 0.01
+        },
+        {
+          "fold": 8,
+          "test_speaker": "Ses04_M",
+          "UA": 0.6499362056924343,
+          "macro_F1": 0.6293167332809276,
+          "weighted_F1": 0.6211430435335089,
+          "WA": 0.6202783300198808,
+          "val_UA": 0.7330117468912036,
+          "param_norm": "speaker",
+          "param_layer": 11,
+          "param_C": 0.01
+        },
+        {
+          "fold": 9,
+          "test_speaker": "Ses05_F",
+          "UA": 0.676468971280292,
+          "macro_F1": 0.646627893182593,
+          "weighted_F1": 0.6399842707793088,
+          "WA": 0.6423728813559322,
+          "val_UA": 0.7003108101307914,
+          "param_norm": "speaker",
+          "param_layer": 11,
+          "param_C": 0.03
+        },
+        {
+          "fold": 10,
+          "test_speaker": "Ses05_M",
+          "UA": 0.6504091810058633,
+          "macro_F1": 0.6155048002623765,
+          "weighted_F1": 0.6147863243141496,
+          "WA": 0.6144393241167435,
+          "val_UA": 0.7208734661564851,
+          "param_norm": "speaker",
+          "param_layer": 9,
+          "param_C": 0.003
+        }
+      ]
+    },
+    "Blendshapes + LR": {
+      "modality": "vídeo",
+      "summary": {
+        "UA": {
+          "mean": 0.4798989050258221,
+          "std": 0.07135771049811349
+        },
+        "macro_F1": {
+          "mean": 0.45737605071085435,
+          "std": 0.06373719480672997
+        },
+        "weighted_F1": {
+          "mean": 0.4743623420973508,
+          "std": 0.06473190845219927
+        },
+        "WA": {
+          "mean": 0.47295157901323215,
+          "std": 0.06133996258075684
+        }
+      },
+      "per_fold": [
+        {
+          "fold": 1,
+          "test_speaker": "Ses01_F",
+          "UA": 0.5289299255464669,
+          "macro_F1": 0.5137170869286575,
+          "weighted_F1": 0.5250299750249612,
+          "WA": 0.5378787878787878,
+          "val_UA": 0.5958800967028944,
+          "param_norm": "global",
+          "param_C": 0.0003
+        },
+        {
+          "fold": 2,
+          "test_speaker": "Ses01_M",
+          "UA": 0.5851081189604301,
+          "macro_F1": 0.5658665310342894,
+          "weighted_F1": 0.5687245401875272,
+          "WA": 0.5691202872531418,
+          "val_UA": 0.5741229843673452,
+          "param_norm": "speaker",
+          "param_C": 0.001
+        },
+        {
+          "fold": 3,
+          "test_speaker": "Ses02_F",
+          "UA": 0.44451552670123695,
+          "macro_F1": 0.43227812566103485,
+          "weighted_F1": 0.4537072389528329,
+          "WA": 0.44490644490644493,
+          "val_UA": 0.5665012404118898,
+          "param_norm": "speaker",
+          "param_C": 0.0003
+        },
+        {
+          "fold": 4,
+          "test_speaker": "Ses02_M",
+          "UA": 0.5250885845623443,
+          "macro_F1": 0.4434262412160681,
+          "weighted_F1": 0.4243795790247656,
+          "WA": 0.44095940959409596,
+          "val_UA": 0.4935219959366075,
+          "param_norm": "global",
+          "param_C": 0.01
+        },
+        {
+          "fold": 5,
+          "test_speaker": "Ses03_F",
+          "UA": 0.47156914156685076,
+          "macro_F1": 0.464482362663871,
+          "weighted_F1": 0.4700347770201421,
+          "WA": 0.47126436781609193,
+          "val_UA": 0.45659148727103427,
+          "param_norm": "speaker",
+          "param_C": 0.001
+        },
+        {
+          "fold": 6,
+          "test_speaker": "Ses03_M",
+          "UA": 0.4108976898284027,
+          "macro_F1": 0.41081760054564354,
+          "weighted_F1": 0.41063314378923527,
+          "WA": 0.40858505564387915,
+          "val_UA": 0.49937682901337793,
+          "param_norm": "speaker",
+          "param_C": 1.0
+        },
+        {
+          "fold": 7,
+          "test_speaker": "Ses04_F",
+          "UA": 0.519366911841238,
+          "macro_F1": 0.4943479746716999,
+          "weighted_F1": 0.564242822142739,
+          "WA": 0.5340909090909091,
+          "val_UA": 0.43762555728842656,
+          "param_norm": "speaker",
+          "param_C": 0.1
+        },
+        {
+          "fold": 8,
+          "test_speaker": "Ses04_M",
+          "UA": 0.3684583552486674,
+          "macro_F1": 0.35527998810143524,
+          "weighted_F1": 0.3798255163005754,
+          "WA": 0.39165009940357853,
+          "val_UA": 0.5314712264958652,
+          "param_norm": "global",
+          "param_C": 0.1
+        },
+        {
+          "fold": 9,
+          "test_speaker": "Ses05_F",
+          "UA": 0.5437462324948452,
+          "macro_F1": 0.504040409063006,
+          "weighted_F1": 0.5068273919073836,
+          "WA": 0.5101694915254237,
+          "val_UA": 0.4120388554201818,
+          "param_norm": "speaker",
+          "param_C": 1.0
+        },
+        {
+          "fold": 10,
+          "test_speaker": "Ses05_M",
+          "UA": 0.4013085635077387,
+          "macro_F1": 0.3895041872228391,
+          "weighted_F1": 0.44021843662334603,
+          "WA": 0.42089093701996927,
+          "val_UA": 0.5691039676195059,
+          "param_norm": "speaker",
+          "param_C": 0.001
+        }
+      ]
+    },
+    "Fusión temprana": {
+      "modality": "fusión",
+      "summary": {
+        "UA": {
+          "mean": 0.7120382540570604,
+          "std": 0.03184945928089761
+        },
+        "macro_F1": {
+          "mean": 0.6823194675005186,
+          "std": 0.020846023830399556
+        },
+        "weighted_F1": {
+          "mean": 0.6824614463536953,
+          "std": 0.021842956667357843
+        },
+        "WA": {
+          "mean": 0.6814154435054379,
+          "std": 0.02133856226368317
+        }
+      },
+      "per_fold": [
+        {
+          "fold": 1,
+          "test_speaker": "Ses01_F",
+          "UA": 0.7199998205637304,
+          "macro_F1": 0.6917456226056102,
+          "weighted_F1": 0.6917134222758788,
+          "WA": 0.6912878787878788,
+          "val_UA": 0.7637006246997676,
+          "param_norm": "speaker",
+          "param_layer": 6,
+          "param_C": 0.003
+        },
+        {
+          "fold": 2,
+          "test_speaker": "Ses01_M",
+          "UA": 0.7433283903334752,
+          "macro_F1": 0.7175730547578674,
+          "weighted_F1": 0.7081106832127619,
+          "WA": 0.7109515260323159,
+          "val_UA": 0.7436436787940547,
+          "param_norm": "speaker",
+          "param_layer": 5,
+          "param_C": 0.001
+        },
+        {
+          "fold": 3,
+          "test_speaker": "Ses02_F",
+          "UA": 0.7164705240781438,
+          "macro_F1": 0.6894171670353422,
+          "weighted_F1": 0.6855604283035621,
+          "WA": 0.6860706860706861,
+          "val_UA": 0.7686086865314983,
+          "param_norm": "speaker",
+          "param_layer": 7,
+          "param_C": 0.003
+        },
+        {
+          "fold": 4,
+          "test_speaker": "Ses02_M",
+          "UA": 0.7556544768836476,
+          "macro_F1": 0.6892402548841362,
+          "weighted_F1": 0.6928760233155152,
+          "WA": 0.6900369003690037,
+          "val_UA": 0.7545810607079988,
+          "param_norm": "speaker",
+          "param_layer": 5,
+          "param_C": 0.001
+        },
+        {
+          "fold": 5,
+          "test_speaker": "Ses03_F",
+          "UA": 0.6853231094928832,
+          "macro_F1": 0.6766080593415782,
+          "weighted_F1": 0.6747723929552607,
+          "WA": 0.6724137931034483,
+          "val_UA": 0.6986977793440152,
+          "param_norm": "speaker",
+          "param_layer": 10,
+          "param_C": 0.01
+        },
+        {
+          "fold": 6,
+          "test_speaker": "Ses03_M",
+          "UA": 0.6557675192085585,
+          "macro_F1": 0.6493517400422835,
+          "weighted_F1": 0.6447491055966236,
+          "WA": 0.6454689984101749,
+          "val_UA": 0.6740456317570196,
+          "param_norm": "global",
+          "param_layer": 12,
+          "param_C": 0.01
+        },
+        {
+          "fold": 7,
+          "test_speaker": "Ses04_F",
+          "UA": 0.7329523325346134,
+          "macro_F1": 0.6747884917401845,
+          "weighted_F1": 0.7034051867228466,
+          "WA": 0.6931818181818182,
+          "val_UA": 0.6950932250320969,
+          "param_norm": "speaker",
+          "param_layer": 10,
+          "param_C": 0.01
+        },
+        {
+          "fold": 8,
+          "test_speaker": "Ses04_M",
+          "UA": 0.6821954878706754,
+          "macro_F1": 0.6639411985604393,
+          "weighted_F1": 0.6546332155310794,
+          "WA": 0.6560636182902585,
+          "val_UA": 0.7491531600547502,
+          "param_norm": "speaker",
+          "param_layer": 11,
+          "param_C": 0.003
+        },
+        {
+          "fold": 9,
+          "test_speaker": "Ses05_F",
+          "UA": 0.7360972591965933,
+          "macro_F1": 0.7070562087754516,
+          "weighted_F1": 0.7035097950579958,
+          "WA": 0.7050847457627119,
+          "val_UA": 0.7159272487151915,
+          "param_norm": "speaker",
+          "param_layer": 11,
+          "param_C": 0.01
+        },
+        {
+          "fold": 10,
+          "test_speaker": "Ses05_M",
+          "UA": 0.6925936204082848,
+          "macro_F1": 0.6634728772622932,
+          "weighted_F1": 0.6652842105654286,
+          "WA": 0.663594470046083,
+          "val_UA": 0.7831312462971731,
+          "param_norm": "speaker",
+          "param_layer": 9,
+          "param_C": 0.003
+        }
+      ]
+    },
+    "Fusión tardía": {
+      "modality": "fusión",
+      "summary": {
+        "UA": {
+          "mean": 0.6824178998026925,
+          "std": 0.02396673307352329
+        },
+        "macro_F1": {
+          "mean": 0.6541192282977899,
+          "std": 0.02673428751817952
+        },
+        "weighted_F1": {
+          "mean": 0.6543440731247768,
+          "std": 0.03187173332626401
+        },
+        "WA": {
+          "mean": 0.6549606402592323,
+          "std": 0.02820083900163669
+        }
+      },
+      "per_fold": [
+        {
+          "fold": 1,
+          "test_speaker": "Ses01_F",
+          "UA": 0.6861085864845263,
+          "macro_F1": 0.6674595412076009,
+          "weighted_F1": 0.6693158274505214,
+          "WA": 0.6685606060606061,
+          "val_UA": 0.7613638186095114,
+          "param_alpha": 0.8
+        },
+        {
+          "fold": 2,
+          "test_speaker": "Ses01_M",
+          "UA": 0.7106019524213882,
+          "macro_F1": 0.6965985978204836,
+          "weighted_F1": 0.6838896457870629,
+          "WA": 0.6822262118491921,
+          "val_UA": 0.731226010831274,
+          "param_alpha": 0.5
+        },
+        {
+          "fold": 3,
+          "test_speaker": "Ses02_F",
+          "UA": 0.7134581826624068,
+          "macro_F1": 0.6884447281293395,
+          "weighted_F1": 0.693037473258288,
+          "WA": 0.6923076923076923,
+          "val_UA": 0.7664664678359373,
+          "param_alpha": 0.6
+        },
+        {
+          "fold": 4,
+          "test_speaker": "Ses02_M",
+          "UA": 0.6896612581060005,
+          "macro_F1": 0.6068684201549719,
+          "weighted_F1": 0.586419166804396,
+          "WA": 0.5977859778597786,
+          "val_UA": 0.7305075097201204,
+          "param_alpha": 0.5
+        },
+        {
+          "fold": 5,
+          "test_speaker": "Ses03_F",
+          "UA": 0.6742356425488061,
+          "macro_F1": 0.6662069824408743,
+          "weighted_F1": 0.66988526452263,
+          "WA": 0.6781609195402298,
+          "val_UA": 0.6972043412499775,
+          "param_alpha": 0.5
+        },
+        {
+          "fold": 6,
+          "test_speaker": "Ses03_M",
+          "UA": 0.6389273302997487,
+          "macro_F1": 0.633000522987686,
+          "weighted_F1": 0.6304786852849981,
+          "WA": 0.6311605723370429,
+          "val_UA": 0.668896229923388,
+          "param_alpha": 0.3
+        },
+        {
+          "fold": 7,
+          "test_speaker": "Ses04_F",
+          "UA": 0.7023322548189003,
+          "macro_F1": 0.6474288602903719,
+          "weighted_F1": 0.6802945429672758,
+          "WA": 0.6647727272727273,
+          "val_UA": 0.6857475436826183,
+          "param_alpha": 0.3
+        },
+        {
+          "fold": 8,
+          "test_speaker": "Ses04_M",
+          "UA": 0.6528399992325157,
+          "macro_F1": 0.6394599439577764,
+          "weighted_F1": 0.6357342777311404,
+          "WA": 0.6401590457256461,
+          "val_UA": 0.7520508095573316,
+          "param_alpha": 0.4
+        },
+        {
+          "fold": 9,
+          "test_speaker": "Ses05_F",
+          "UA": 0.6842111135257639,
+          "macro_F1": 0.655247909543266,
+          "weighted_F1": 0.6479296227371932,
+          "WA": 0.6508474576271186,
+          "val_UA": 0.7058831232904903,
+          "param_alpha": 0.2
+        },
+        {
+          "fold": 10,
+          "test_speaker": "Ses05_M",
+          "UA": 0.671802677926868,
+          "macro_F1": 0.6404767764455287,
+          "weighted_F1": 0.646456224704263,
+          "WA": 0.6436251920122887,
+          "val_UA": 0.7719904263328237,
+          "param_alpha": 0.5
+        }
+      ]
+    }
+  },
+  "paired_comparisons_UA": [
+    {
+      "comparación": "HuBERT + LR  vs  eGeMAPS + LR (base)",
+      "Δ medio": 0.08517713112858867,
+      "hablantes que mejoran": "10/10",
+      "Δ mínimo": 0.055430867209934176,
+      "Δ máximo": 0.13059935589915606,
+      "p (Wilcoxon)": 0.001953125
+    },
+    {
+      "comparación": "Fusión temprana  vs  HuBERT + LR",
+      "Δ medio": 0.042975025441663574,
+      "hablantes que mejoran": "10/10",
+      "Δ mínimo": 0.0150298128146229,
+      "Δ máximo": 0.08144496580737925,
+      "p (Wilcoxon)": 0.001953125
+    },
+    {
+      "comparación": "Fusión tardía  vs  HuBERT + LR",
+      "Δ medio": 0.013354671187295464,
+      "hablantes que mejoran": "7/10",
+      "Δ mínimo": -0.001810376094186883,
+      "Δ máximo": 0.048718527895292296,
+      "p (Wilcoxon)": 0.02734375
+    },
+    {
+      "comparación": "Fusión temprana  vs  Fusión tardía",
+      "Δ medio": 0.029620354254368108,
+      "hablantes que mejoran": "10/10",
+      "Δ mínimo": 0.00301234141573703,
+      "Δ máximo": 0.06599321877764708,
+      "p (Wilcoxon)": 0.001953125
+    },
+    {
+      "comparación": "Fusión temprana  vs  Blendshapes + LR",
+      "Δ medio": 0.2321393490312384,
+      "hablantes que mejoran": "10/10",
+      "Δ mínimo": 0.15822027137304506,
+      "Δ máximo": 0.31373713262200803,
+      "p (Wilcoxon)": 0.001953125
+    }
+  ],
+  "normalisation_ablation_UA": [
+    {
+      "modelo": "eGeMAPS + LR (base)",
+      "normalización": "global",
+      "UA": 0.5646597991420389,
+      "UA_std": 0.043705382720365685,
+      "macro_F1": 0.5236099517455516
+    },
+    {
+      "modelo": "eGeMAPS + LR (base)",
+      "normalización": "speaker",
+      "UA": 0.5914685168678345,
+      "UA_std": 0.024898461819262523,
+      "macro_F1": 0.5535854298067986
+    },
+    {
+      "modelo": "HuBERT + LR",
+      "normalización": "global",
+      "UA": 0.6636012246739437,
+      "UA_std": 0.025933053385134377,
+      "macro_F1": 0.6464068422610794
+    },
+    {
+      "modelo": "HuBERT + LR",
+      "normalización": "speaker",
+      "UA": 0.6742093987040056,
+      "UA_std": 0.018209376228630343,
+      "macro_F1": 0.6443185592409741
+    },
+    {
+      "modelo": "Blendshapes + LR",
+      "normalización": "global",
+      "UA": 0.4775844249195641,
+      "UA_std": 0.06978485605352537,
+      "macro_F1": 0.45832113790629314
+    },
+    {
+      "modelo": "Blendshapes + LR",
+      "normalización": "speaker",
+      "UA": 0.48846757382053524,
+      "UA_std": 0.06351364699634945,
+      "macro_F1": 0.46805575046867387
+    }
+  ],
+  "subgroups_UA": {
+    "contexto": [
+      {
+        "grupo": "guionizado",
+        "n": 2588,
+        "eGeMAPS + LR (base)": 0.4876914963361058,
+        "HuBERT + LR": 0.603691364153877,
+        "Blendshapes + LR": 0.41319206947675313,
+        "Fusión temprana": 0.632811011870199,
+        "Fusión tardía": 0.611508804814136
+      },
+      {
+        "grupo": "improvisado",
+        "n": 2943,
+        "eGeMAPS + LR (base)": 0.6123081552054186,
+        "HuBERT + LR": 0.6862333256108737,
+        "Blendshapes + LR": 0.5270269955595763,
+        "Fusión temprana": 0.7228384146493613,
+        "Fusión tardía": 0.7049793720631891
+      }
+    ],
+    "lado (captura)": [
+      {
+        "grupo": "derecha",
+        "n": 2750,
+        "eGeMAPS + LR (base)": 0.5532887154615327,
+        "HuBERT + LR": 0.6519054654348517,
+        "Blendshapes + LR": 0.3805080425904448,
+        "Fusión temprana": 0.6666130447877417,
+        "Fusión tardía": 0.6513384104755678
+      },
+      {
+        "grupo": "izquierda (con marcadores)",
+        "n": 2781,
+        "eGeMAPS + LR (base)": 0.5560794651619053,
+        "HuBERT + LR": 0.6547391722283074,
+        "Blendshapes + LR": 0.5063776615248243,
+        "Fusión temprana": 0.7023202167973626,
+        "Fusión tardía": 0.6717112696565236
+      }
+    ],
+    "cara visible": [
+      {
+        "grupo": "no",
+        "n": 525,
+        "eGeMAPS + LR (base)": 0.5049042119584836,
+        "HuBERT + LR": 0.6286785495854323,
+        "Blendshapes + LR": 0.336288300599874,
+        "Fusión temprana": 0.6140346604824252,
+        "Fusión tardía": 0.6229075751531981
+      },
+      {
+        "grupo": "sí (≥ 50 % fotogramas)",
+        "n": 5006,
+        "eGeMAPS + LR (base)": 0.5646419155795541,
+        "HuBERT + LR": 0.6607207874296588,
+        "Blendshapes + LR": 0.4845974752086657,
+        "Fusión temprana": 0.7008110231332181,
+        "Fusión tardía": 0.6762326216834799
+      }
+    ]
+  },
+  "per_class": {
+    "eGeMAPS + LR (base)": [
+      {
+        "index": "neutral",
+        "precision": 0.5034097954122753,
+        "recall": 0.47540983606557374,
+        "F1": 0.48900933453778983,
+        "n": 1708
+      },
+      {
+        "index": "happy",
+        "precision": 0.5542452830188679,
+        "recall": 0.43092909535452323,
+        "F1": 0.48486932599724897,
+        "n": 1636
+      },
+      {
+        "index": "sad",
+        "precision": 0.5388283378746594,
+        "recall": 0.7297047970479705,
+        "F1": 0.6199059561128527,
+        "n": 1084
+      },
+      {
+        "index": "angry",
+        "precision": 0.5747028862478778,
+        "recall": 0.6137805983680871,
+        "F1": 0.5935992985532661,
+        "n": 1103
+      }
+    ],
+    "HuBERT + LR": [
+      {
+        "index": "neutral",
+        "precision": 0.6216914138153647,
+        "recall": 0.5638173302107728,
+        "F1": 0.591341725514277,
+        "n": 1708
+      },
+      {
+        "index": "happy",
+        "precision": 0.662589928057554,
+        "recall": 0.562958435207824,
+        "F1": 0.6087243886318572,
+        "n": 1636
+      },
+      {
+        "index": "sad",
+        "precision": 0.5909407665505226,
+        "recall": 0.7822878228782287,
+        "F1": 0.6732830488289003,
+        "n": 1084
+      },
+      {
+        "index": "angry",
+        "precision": 0.6905790838375108,
+        "recall": 0.7243880326382592,
+        "F1": 0.7070796460176991,
+        "n": 1103
+      }
+    ],
+    "Blendshapes + LR": [
+      {
+        "index": "neutral",
+        "precision": 0.4346590909090909,
+        "recall": 0.3583138173302108,
+        "F1": 0.392811296534018,
+        "n": 1708
+      },
+      {
+        "index": "happy",
+        "precision": 0.6673582295988935,
+        "recall": 0.5898533007334963,
+        "F1": 0.6262167423750811,
+        "n": 1636
+      },
+      {
+        "index": "sad",
+        "precision": 0.36834427425237054,
+        "recall": 0.46586715867158673,
+        "F1": 0.41140529531568226,
+        "n": 1084
+      },
+      {
+        "index": "angry",
+        "precision": 0.40505359877488517,
+        "recall": 0.4796010879419764,
+        "F1": 0.43918638439186386,
+        "n": 1103
+      }
+    ],
+    "Fusión temprana": [
+      {
+        "index": "neutral",
+        "precision": 0.6469489414694894,
+        "recall": 0.6083138173302107,
+        "F1": 0.6270368135184068,
+        "n": 1708
+      },
+      {
+        "index": "happy",
+        "precision": 0.7361878453038674,
+        "recall": 0.6515892420537898,
+        "F1": 0.6913099870298314,
+        "n": 1636
+      },
+      {
+        "index": "sad",
+        "precision": 0.6552262090483619,
+        "recall": 0.7749077490774908,
+        "F1": 0.7100591715976331,
+        "n": 1084
+      },
+      {
+        "index": "angry",
+        "precision": 0.6870292887029289,
+        "recall": 0.7443336355394379,
+        "F1": 0.7145343777197564,
+        "n": 1103
+      }
+    ]
+  }
+}

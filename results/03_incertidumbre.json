@@ -1,0 +1,1125 @@
+{
+  "created": "2026-11-30T14:16:21",
+  "calibration": {
+    "method": "temperature scaling fitted on the validation speaker (NLL)",
+    "table": [
+      {
+        "modelo": "HuBERT + LR",
+        "T media [mín-máx]": "1.31 [0.93-1.50]",
+        "ECE antes": 0.07045742508365453,
+        "ECE después": 0.026366636751899337,
+        "NLL antes": 0.9223164298049094,
+        "NLL después": 0.8875685994461855,
+        "Brier antes": 0.4970348613040682,
+        "Brier después": 0.4883447532296175,
+        "confianza media": 0.6483255381592045,
+        "acierto": 0.6384017356716688
+      },
+      {
+        "modelo": "Blendshapes + LR",
+        "T media [mín-máx]": "1.18 [0.36-2.23]",
+        "ECE antes": 0.046873981871628195,
+        "ECE después": 0.030293598521060852,
+        "NLL antes": 1.2072586363587965,
+        "NLL después": 1.1865855562746666,
+        "Brier antes": 0.6466744981464048,
+        "Brier después": 0.640284469129644,
+        "confianza media": 0.5006017355377728,
+        "acierto": 0.4720665340806364
+      },
+      {
+        "modelo": "Fusión temprana",
+        "T media [mín-máx]": "1.11 [0.82-1.52]",
+        "ECE antes": 0.03951377002547604,
+        "ECE después": 0.023178827489607035,
+        "NLL antes": 0.8140158979966675,
+        "NLL después": 0.8001620699091946,
+        "Brier antes": 0.4422752827060864,
+        "Brier después": 0.4391373565016345,
+        "confianza media": 0.6858845696681027,
+        "acierto": 0.6808895317302477
+      },
+      {
+        "modelo": "Fusión tardía",
+        "T media [mín-máx]": "0.66 [0.30-0.98]",
+        "ECE antes": 0.09478206581586407,
+        "ECE después": 0.0277830536239239,
+        "NLL antes": 0.9074361486433267,
+        "NLL después": 0.8608033449903099,
+        "Brier antes": 0.48906951661251685,
+        "Brier después": 0.46524299147016906,
+        "confianza media": 0.6747671578456172,
+        "acierto": 0.653950461037787
+      }
+    ],
+    "temperatures": [
+      {
+        "model": "HuBERT + LR",
+        "fold": 1,
+        "T": 1.1473709161941532
+      },
+      {
+        "model": "HuBERT + LR",
+        "fold": 2,
+        "T": 1.3021866122366497
+      },
+      {
+        "model": "HuBERT + LR",
+        "fold": 3,
+        "T": 1.3647950138098852
+      },
+      {
+        "model": "HuBERT + LR",
+        "fold": 4,
+        "T": 1.503119467458821
+      },
+      {
+        "model": "HuBERT + LR",
+        "fold": 5,
+        "T": 1.324566461878522
+      },
+      {
+        "model": "HuBERT + LR",
+        "fold": 6,
+        "T": 1.4171942809654434
+      },
+      {
+        "model": "HuBERT + LR",
+        "fold": 7,
+        "T": 1.2981157736913342
+      },
+      {
+        "model": "HuBERT + LR",
+        "fold": 8,
+        "T": 1.4244376161233954
+      },
+      {
+        "model": "HuBERT + LR",
+        "fold": 9,
+        "T": 1.3860500962774467
+      },
+      {
+        "model": "HuBERT + LR",
+        "fold": 10,
+        "T": 0.9297381592597871
+      },
+      {
+        "model": "Blendshapes + LR",
+        "fold": 1,
+        "T": 0.35755294690724615
+      },
+      {
+        "model": "Blendshapes + LR",
+        "fold": 2,
+        "T": 0.6994702351992278
+      },
+      {
+        "model": "Blendshapes + LR",
+        "fold": 3,
+        "T": 0.5706283526399437
+      },
+      {
+        "model": "Blendshapes + LR",
+        "fold": 4,
+        "T": 1.6143200345697366
+      },
+      {
+        "model": "Blendshapes + LR",
+        "fold": 5,
+        "T": 1.1093184710455364
+      },
+      {
+        "model": "Blendshapes + LR",
+        "fold": 6,
+        "T": 1.6430121844203145
+      },
+      {
+        "model": "Blendshapes + LR",
+        "fold": 7,
+        "T": 2.227398642795498
+      },
+      {
+        "model": "Blendshapes + LR",
+        "fold": 8,
+        "T": 1.0182526712351558
+      },
+      {
+        "model": "Blendshapes + LR",
+        "fold": 9,
+        "T": 1.9334374778186207
+      },
+      {
+        "model": "Blendshapes + LR",
+        "fold": 10,
+        "T": 0.639801080730218
+      },
+      {
+        "model": "Fusión temprana",
+        "fold": 1,
+        "T": 0.8782088598639652
+      },
+      {
+        "model": "Fusión temprana",
+        "fold": 2,
+        "T": 0.9135950877456773
+      },
+      {
+        "model": "Fusión temprana",
+        "fold": 3,
+        "T": 0.9942886715698777
+      },
+      {
+        "model": "Fusión temprana",
+        "fold": 4,
+        "T": 0.8179965590789481
+      },
+      {
+        "model": "Fusión temprana",
+        "fold": 5,
+        "T": 1.305551296796495
+      },
+      {
+        "model": "Fusión temprana",
+        "fold": 6,
+        "T": 1.4250236918268357
+      },
+      {
+        "model": "Fusión temprana",
+        "fold": 7,
+        "T": 1.5150554183310982
+      },
+      {
+        "model": "Fusión temprana",
+        "fold": 8,
+        "T": 1.2085952032837122
+      },
+      {
+        "model": "Fusión temprana",
+        "fold": 9,
+        "T": 1.215185705441911
+      },
+      {
+        "model": "Fusión temprana",
+        "fold": 10,
+        "T": 0.8345506737122774
+      },
+      {
+        "model": "Fusión tardía",
+        "fold": 1,
+        "T": 0.3009755211944819
+      },
+      {
+        "model": "Fusión tardía",
+        "fold": 2,
+        "T": 0.6103238913982084
+      },
+      {
+        "model": "Fusión tardía",
+        "fold": 3,
+        "T": 0.5398705208136575
+      },
+      {
+        "model": "Fusión tardía",
+        "fold": 4,
+        "T": 0.7018258743543546
+      },
+      {
+        "model": "Fusión tardía",
+        "fold": 5,
+        "T": 0.6101881152632146
+      },
+      {
+        "model": "Fusión tardía",
+        "fold": 6,
+        "T": 0.8031948269447706
+      },
+      {
+        "model": "Fusión tardía",
+        "fold": 7,
+        "T": 0.8756806332265399
+      },
+      {
+        "model": "Fusión tardía",
+        "fold": 8,
+        "T": 0.6970785500789105
+      },
+      {
+        "model": "Fusión tardía",
+        "fold": 9,
+        "T": 0.9818661347961748
+      },
+      {
+        "model": "Fusión tardía",
+        "fold": 10,
+        "T": 0.4943949272833957
+      }
+    ]
+  },
+  "error_detection": {
+    "HuBERT + LR": {
+      "AUROC_confidence": 0.6953300764655904
+    },
+    "Fusión temprana": {
+      "AUROC_confidence": 0.7171211330241207
+    },
+    "Fusión tardía": {
+      "AUROC_confidence": 0.7219284644756316
+    }
+  },
+  "confidence_by_annotator_agreement": [
+    {
+      "acuerdo": "0/3",
+      "n": 2,
+      "confianza": 0.8405072960206905,
+      "acierto": 0.5
+    },
+    {
+      "acuerdo": "1/3",
+      "n": 99,
+      "confianza": 0.7083049318422917,
+      "acierto": 0.6161616161616161
+    },
+    {
+      "acuerdo": "2/3",
+      "n": 3872,
+      "confianza": 0.6712127235446572,
+      "acierto": 0.643853305785124
+    },
+    {
+      "acuerdo": "3/3",
+      "n": 1558,
+      "confianza": 0.7207244457156199,
+      "acierto": 0.7772785622593068
+    }
+  ],
+  "coverage_curves": {
+    "HuBERT + LR": [
+      {
+        "coverage": 0.1,
+        "accuracy": 0.9041591320072333,
+        "UA": 0.8372663827080886,
+        "threshold": 0.9068654505348607
+      },
+      {
+        "coverage": 0.15000000000000002,
+        "accuracy": 0.8831325301204819,
+        "UA": 0.8223650128563624,
+        "threshold": 0.8688074523546863
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 0.8625678119349005,
+        "UA": 0.8119363472186053,
+        "threshold": 0.8285801962086026
+      },
+      {
+        "coverage": 0.25,
+        "accuracy": 0.853940708604483,
+        "UA": 0.8204050050062969,
+        "threshold": 0.7915071848098032
+      },
+      {
+        "coverage": 0.30000000000000004,
+        "accuracy": 0.8354430379746836,
+        "UA": 0.8110088691796009,
+        "threshold": 0.7587079418733229
+      },
+      {
+        "coverage": 0.35,
+        "accuracy": 0.8233471074380165,
+        "UA": 0.8065575506629117,
+        "threshold": 0.7257311535422342
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.8056057866184448,
+        "UA": 0.7948532479536461,
+        "threshold": 0.6952225672209473
+      },
+      {
+        "coverage": 0.45000000000000007,
+        "accuracy": 0.7874648453194054,
+        "UA": 0.7839079860616883,
+        "threshold": 0.6611821770143089
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.7697035430224151,
+        "UA": 0.7709564559973652,
+        "threshold": 0.6352321150593933
+      },
+      {
+        "coverage": 0.55,
+        "accuracy": 0.7527942143326759,
+        "UA": 0.7566342964183389,
+        "threshold": 0.6038651684892424
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.7384754444109671,
+        "UA": 0.7475159955807094,
+        "threshold": 0.5776726086190364
+      },
+      {
+        "coverage": 0.65,
+        "accuracy": 0.7240611961057024,
+        "UA": 0.7364752338386779,
+        "threshold": 0.5515126601879113
+      },
+      {
+        "coverage": 0.7000000000000001,
+        "accuracy": 0.7151342975206612,
+        "UA": 0.7293909978116218,
+        "threshold": 0.5249764126217424
+      },
+      {
+        "coverage": 0.75,
+        "accuracy": 0.7041947926711668,
+        "UA": 0.7202714780657452,
+        "threshold": 0.4995214580992678
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.6899435028248587,
+        "UA": 0.707325096961831,
+        "threshold": 0.47690278714753087
+      },
+      {
+        "coverage": 0.85,
+        "accuracy": 0.6790044671346522,
+        "UA": 0.6976601046551129,
+        "threshold": 0.4500552560067015
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.6673362796303737,
+        "UA": 0.6864809400903126,
+        "threshold": 0.42218852761294606
+      },
+      {
+        "coverage": 0.9500000000000001,
+        "accuracy": 0.6549295774647887,
+        "UA": 0.6740202408598935,
+        "threshold": 0.38322775122741226
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.6384017356716688,
+        "UA": 0.6583629052337712,
+        "threshold": 0.2651048112377632
+      }
+    ],
+    "Fusión temprana": [
+      {
+        "coverage": 0.1,
+        "accuracy": 0.9439421338155516,
+        "UA": 0.8889840668575157,
+        "threshold": 0.944898637393969
+      },
+      {
+        "coverage": 0.15000000000000002,
+        "accuracy": 0.9168674698795181,
+        "UA": 0.8703386662514776,
+        "threshold": 0.9152003159854545
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 0.9023508137432188,
+        "UA": 0.8636918543245092,
+        "threshold": 0.8819778657468939
+      },
+      {
+        "coverage": 0.25,
+        "accuracy": 0.8900939985538684,
+        "UA": 0.8578168125435601,
+        "threshold": 0.8484730873117823
+      },
+      {
+        "coverage": 0.30000000000000004,
+        "accuracy": 0.8818565400843882,
+        "UA": 0.8590464240699616,
+        "threshold": 0.8147438755705076
+      },
+      {
+        "coverage": 0.35,
+        "accuracy": 0.8682851239669421,
+        "UA": 0.8512811713775127,
+        "threshold": 0.7806772336973122
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.8571428571428571,
+        "UA": 0.8456105204072826,
+        "threshold": 0.746170949185024
+      },
+      {
+        "coverage": 0.45000000000000007,
+        "accuracy": 0.840498192044998,
+        "UA": 0.8336550376314653,
+        "threshold": 0.7143160132850983
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.8253796095444685,
+        "UA": 0.8229943343138749,
+        "threshold": 0.6830163240230931
+      },
+      {
+        "coverage": 0.55,
+        "accuracy": 0.8083497698882314,
+        "UA": 0.8092473029736992,
+        "threshold": 0.6508066018333806
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.7978306718891233,
+        "UA": 0.8015365887164202,
+        "threshold": 0.6175533559227689
+      },
+      {
+        "coverage": 0.65,
+        "accuracy": 0.7796940194714882,
+        "UA": 0.7859021693486511,
+        "threshold": 0.5847919161219705
+      },
+      {
+        "coverage": 0.7000000000000001,
+        "accuracy": 0.7636880165289256,
+        "UA": 0.7725449727055974,
+        "threshold": 0.5564042608934293
+      },
+      {
+        "coverage": 0.75,
+        "accuracy": 0.7471070395371263,
+        "UA": 0.7571341455234669,
+        "threshold": 0.5291213788573299
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.7324293785310735,
+        "UA": 0.7441079541325247,
+        "threshold": 0.5013747801644673
+      },
+      {
+        "coverage": 0.85,
+        "accuracy": 0.7215486066794299,
+        "UA": 0.7337969606521428,
+        "threshold": 0.47323518587704994
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.7099236641221374,
+        "UA": 0.7226807409126244,
+        "threshold": 0.44008932636584325
+      },
+      {
+        "coverage": 0.9500000000000001,
+        "accuracy": 0.6958507803578227,
+        "UA": 0.709389472455397,
+        "threshold": 0.3993714907149025
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.6808895317302477,
+        "UA": 0.6947861110002322,
+        "threshold": 0.2766146866054135
+      }
+    ],
+    "Fusión tardía": [
+      {
+        "coverage": 0.1,
+        "accuracy": 0.9312839059674503,
+        "UA": 0.8293471688747789,
+        "threshold": 0.9088736864190303
+      },
+      {
+        "coverage": 0.15000000000000002,
+        "accuracy": 0.9144578313253012,
+        "UA": 0.837738340528519,
+        "threshold": 0.8705651697893652
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 0.9059674502712477,
+        "UA": 0.8574255873904908,
+        "threshold": 0.8420039994337617
+      },
+      {
+        "coverage": 0.25,
+        "accuracy": 0.8922631959508315,
+        "UA": 0.8571051859854917,
+        "threshold": 0.8138843883399589
+      },
+      {
+        "coverage": 0.30000000000000004,
+        "accuracy": 0.8710066305003014,
+        "UA": 0.8442280419253625,
+        "threshold": 0.7877992241997264
+      },
+      {
+        "coverage": 0.35,
+        "accuracy": 0.8548553719008265,
+        "UA": 0.8361548749401835,
+        "threshold": 0.761443053842078
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.8404159132007233,
+        "UA": 0.8298503848334736,
+        "threshold": 0.7339030134795572
+      },
+      {
+        "coverage": 0.45000000000000007,
+        "accuracy": 0.8256327842507031,
+        "UA": 0.8210333023524123,
+        "threshold": 0.7072800796280339
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.8083875632682574,
+        "UA": 0.8075687595621875,
+        "threshold": 0.6774007669901914
+      },
+      {
+        "coverage": 0.55,
+        "accuracy": 0.7859960552268245,
+        "UA": 0.7890197774399456,
+        "threshold": 0.6501279250149954
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.7716179572160289,
+        "UA": 0.7758595807426414,
+        "threshold": 0.6196612254204072
+      },
+      {
+        "coverage": 0.65,
+        "accuracy": 0.7571627260083449,
+        "UA": 0.7635165416186747,
+        "threshold": 0.59079986763983
+      },
+      {
+        "coverage": 0.7000000000000001,
+        "accuracy": 0.7383780991735537,
+        "UA": 0.7477163021790647,
+        "threshold": 0.5625326151895986
+      },
+      {
+        "coverage": 0.75,
+        "accuracy": 0.7217936354869817,
+        "UA": 0.733680611869506,
+        "threshold": 0.5332268919836087
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.7100564971751412,
+        "UA": 0.7230592643773868,
+        "threshold": 0.5059942457538443
+      },
+      {
+        "coverage": 0.85,
+        "accuracy": 0.6981493299298022,
+        "UA": 0.7119808856305433,
+        "threshold": 0.47726186546334237
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.6866211329851346,
+        "UA": 0.701441690782091,
+        "threshold": 0.4438409682584776
+      },
+      {
+        "coverage": 0.9500000000000001,
+        "accuracy": 0.6705367339170156,
+        "UA": 0.6868593617080267,
+        "threshold": 0.39884633323627333
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.653950461037787,
+        "UA": 0.6721658893625113,
+        "threshold": 0.2731590215627901
+      }
+    ]
+  },
+  "abstention": {
+    "target_accuracy": 0.8,
+    "per_model": {
+      "HuBERT + LR": [
+        {
+          "fold": 1,
+          "test_speaker": "Ses01_F",
+          "threshold": 0.5879073222888164,
+          "coverage": 0.6439393939393939,
+          "accuracy_accepted": 0.75,
+          "UA_accepted": 0.7707844280347196,
+          "accuracy_all": 0.6704545454545454
+        },
+        {
+          "fold": 2,
+          "test_speaker": "Ses01_M",
+          "threshold": 0.6460369895802159,
+          "coverage": 0.47217235188509876,
+          "accuracy_accepted": 0.7414448669201521,
+          "UA_accepted": 0.7361739810269223,
+          "accuracy_all": 0.6409335727109515
+        },
+        {
+          "fold": 3,
+          "test_speaker": "Ses02_F",
+          "threshold": 0.6725365083506198,
+          "coverage": 0.4074844074844075,
+          "accuracy_accepted": 0.8622448979591837,
+          "UA_accepted": 0.8559710963219936,
+          "accuracy_all": 0.6611226611226612
+        },
+        {
+          "fold": 4,
+          "test_speaker": "Ses02_M",
+          "threshold": 0.637277948026556,
+          "coverage": 0.5,
+          "accuracy_accepted": 0.7380073800738007,
+          "UA_accepted": 0.7680646804176215,
+          "accuracy_all": 0.6088560885608856
+        },
+        {
+          "fold": 5,
+          "test_speaker": "Ses03_F",
+          "threshold": 0.6790369164118297,
+          "coverage": 0.4904214559386973,
+          "accuracy_accepted": 0.83203125,
+          "UA_accepted": 0.7947206108594093,
+          "accuracy_all": 0.6609195402298851
+        },
+        {
+          "fold": 6,
+          "test_speaker": "Ses03_M",
+          "threshold": 0.6338957129591336,
+          "coverage": 0.3656597774244833,
+          "accuracy_accepted": 0.7565217391304347,
+          "UA_accepted": 0.7241685022529727,
+          "accuracy_all": 0.6343402225755167
+        },
+        {
+          "fold": 7,
+          "test_speaker": "Ses04_F",
+          "threshold": 0.6918233286358553,
+          "coverage": 0.4166666666666667,
+          "accuracy_accepted": 0.8363636363636363,
+          "UA_accepted": 0.8471408278170451,
+          "accuracy_all": 0.6382575757575758
+        },
+        {
+          "fold": 8,
+          "test_speaker": "Ses04_M",
+          "threshold": 0.5847892877031922,
+          "coverage": 0.5248508946322068,
+          "accuracy_accepted": 0.7727272727272727,
+          "UA_accepted": 0.7655168776371307,
+          "accuracy_all": 0.6202783300198808
+        },
+        {
+          "fold": 9,
+          "test_speaker": "Ses05_F",
+          "threshold": 0.6531172169197177,
+          "coverage": 0.5254237288135594,
+          "accuracy_accepted": 0.7645161290322581,
+          "UA_accepted": 0.7710235679560348,
+          "accuracy_all": 0.6423728813559322
+        },
+        {
+          "fold": 10,
+          "test_speaker": "Ses05_M",
+          "threshold": 0.5959487736849645,
+          "coverage": 0.5898617511520737,
+          "accuracy_accepted": 0.7265625,
+          "UA_accepted": 0.759511820571567,
+          "accuracy_all": 0.6144393241167435
+        }
+      ],
+      "Fusión temprana": [
+        {
+          "fold": 1,
+          "test_speaker": "Ses01_F",
+          "threshold": 0.5467688684013665,
+          "coverage": 0.821969696969697,
+          "accuracy_accepted": 0.7442396313364056,
+          "UA_accepted": 0.7685830539125192,
+          "accuracy_all": 0.6912878787878788
+        },
+        {
+          "fold": 2,
+          "test_speaker": "Ses01_M",
+          "threshold": 0.6678968480223785,
+          "coverage": 0.5242369838420108,
+          "accuracy_accepted": 0.8595890410958904,
+          "UA_accepted": 0.8603550565899962,
+          "accuracy_all": 0.7109515260323159
+        },
+        {
+          "fold": 3,
+          "test_speaker": "Ses02_F",
+          "threshold": 0.6118512883067047,
+          "coverage": 0.5509355509355509,
+          "accuracy_accepted": 0.8301886792452831,
+          "UA_accepted": 0.8333644568938686,
+          "accuracy_all": 0.6860706860706861
+        },
+        {
+          "fold": 4,
+          "test_speaker": "Ses02_M",
+          "threshold": 0.5661644583841736,
+          "coverage": 0.7029520295202952,
+          "accuracy_accepted": 0.7611548556430446,
+          "UA_accepted": 0.8046333589499057,
+          "accuracy_all": 0.6900369003690037
+        },
+        {
+          "fold": 5,
+          "test_speaker": "Ses03_F",
+          "threshold": 0.6380078167796751,
+          "coverage": 0.5555555555555556,
+          "accuracy_accepted": 0.7965517241379311,
+          "UA_accepted": 0.7956447015425888,
+          "accuracy_all": 0.6724137931034483
+        },
+        {
+          "fold": 6,
+          "test_speaker": "Ses03_M",
+          "threshold": 0.6361046607100295,
+          "coverage": 0.492845786963434,
+          "accuracy_accepted": 0.7645161290322581,
+          "UA_accepted": 0.7572768261620254,
+          "accuracy_all": 0.6454689984101749
+        },
+        {
+          "fold": 7,
+          "test_speaker": "Ses04_F",
+          "threshold": 0.6676747162575155,
+          "coverage": 0.4640151515151515,
+          "accuracy_accepted": 0.8612244897959184,
+          "UA_accepted": 0.8718125033988635,
+          "accuracy_all": 0.6931818181818182
+        },
+        {
+          "fold": 8,
+          "test_speaker": "Ses04_M",
+          "threshold": 0.5478946306777209,
+          "coverage": 0.6620278330019881,
+          "accuracy_accepted": 0.7567567567567568,
+          "UA_accepted": 0.7677655365005996,
+          "accuracy_all": 0.6560636182902585
+        },
+        {
+          "fold": 9,
+          "test_speaker": "Ses05_F",
+          "threshold": 0.6472971268967798,
+          "coverage": 0.6033898305084746,
+          "accuracy_accepted": 0.8342696629213483,
+          "UA_accepted": 0.8502631136021661,
+          "accuracy_all": 0.7050847457627119
+        },
+        {
+          "fold": 10,
+          "test_speaker": "Ses05_M",
+          "threshold": 0.5005296659304199,
+          "coverage": 0.8602150537634409,
+          "accuracy_accepted": 0.7,
+          "UA_accepted": 0.7239037542916853,
+          "accuracy_all": 0.663594470046083
+        }
+      ],
+      "Fusión tardía": [
+        {
+          "fold": 1,
+          "test_speaker": "Ses01_F",
+          "threshold": 0.506680818831239,
+          "coverage": 0.8731060606060606,
+          "accuracy_accepted": 0.6984815618221258,
+          "UA_accepted": 0.7139898904952307,
+          "accuracy_all": 0.6685606060606061
+        },
+        {
+          "fold": 2,
+          "test_speaker": "Ses01_M",
+          "threshold": 0.6516780072940916,
+          "coverage": 0.578096947935368,
+          "accuracy_accepted": 0.7981366459627329,
+          "UA_accepted": 0.8139129057180309,
+          "accuracy_all": 0.6822262118491921
+        },
+        {
+          "fold": 3,
+          "test_speaker": "Ses02_F",
+          "threshold": 0.6308005032959023,
+          "coverage": 0.5363825363825364,
+          "accuracy_accepted": 0.8565891472868217,
+          "UA_accepted": 0.8613037231384307,
+          "accuracy_all": 0.6923076923076923
+        },
+        {
+          "fold": 4,
+          "test_speaker": "Ses02_M",
+          "threshold": 0.5388278348769918,
+          "coverage": 0.6992619926199262,
+          "accuracy_accepted": 0.7018469656992085,
+          "UA_accepted": 0.7581871991354749,
+          "accuracy_all": 0.5977859778597786
+        },
+        {
+          "fold": 5,
+          "test_speaker": "Ses03_F",
+          "threshold": 0.655165317934153,
+          "coverage": 0.5842911877394636,
+          "accuracy_accepted": 0.7868852459016393,
+          "UA_accepted": 0.7542441460055096,
+          "accuracy_all": 0.6781609195402298
+        },
+        {
+          "fold": 6,
+          "test_speaker": "Ses03_M",
+          "threshold": 0.6490489103799932,
+          "coverage": 0.4769475357710652,
+          "accuracy_accepted": 0.7566666666666667,
+          "UA_accepted": 0.7468184340564965,
+          "accuracy_all": 0.6311605723370429
+        },
+        {
+          "fold": 7,
+          "test_speaker": "Ses04_F",
+          "threshold": 0.6519686790824765,
+          "coverage": 0.5037878787878788,
+          "accuracy_accepted": 0.8157894736842105,
+          "UA_accepted": 0.8431708991077558,
+          "accuracy_all": 0.6647727272727273
+        },
+        {
+          "fold": 8,
+          "test_speaker": "Ses04_M",
+          "threshold": 0.5513622590667724,
+          "coverage": 0.705765407554672,
+          "accuracy_accepted": 0.7183098591549296,
+          "UA_accepted": 0.7218214214513556,
+          "accuracy_all": 0.6401590457256461
+        },
+        {
+          "fold": 9,
+          "test_speaker": "Ses05_F",
+          "threshold": 0.6747393529613042,
+          "coverage": 0.5728813559322034,
+          "accuracy_accepted": 0.7751479289940828,
+          "UA_accepted": 0.7845998875562219,
+          "accuracy_all": 0.6508474576271186
+        },
+        {
+          "fold": 10,
+          "test_speaker": "Ses05_M",
+          "threshold": 0.5709663927698897,
+          "coverage": 0.695852534562212,
+          "accuracy_accepted": 0.7262693156732892,
+          "UA_accepted": 0.7471578717576282,
+          "accuracy_all": 0.6436251920122887
+        }
+      ]
+    }
+  },
+  "abstention_variability": {
+    "speaker": [
+      {
+        "speaker": "Ses01_F",
+        "n": 528,
+        "cobertura": 0.821969696969697,
+        "acierto_aceptadas": 0.7442396313364056
+      },
+      {
+        "speaker": "Ses01_M",
+        "n": 557,
+        "cobertura": 0.5242369838420108,
+        "acierto_aceptadas": 0.8595890410958904
+      },
+      {
+        "speaker": "Ses02_F",
+        "n": 481,
+        "cobertura": 0.5509355509355509,
+        "acierto_aceptadas": 0.8301886792452831
+      },
+      {
+        "speaker": "Ses02_M",
+        "n": 542,
+        "cobertura": 0.7029520295202952,
+        "acierto_aceptadas": 0.7611548556430446
+      },
+      {
+        "speaker": "Ses03_F",
+        "n": 522,
+        "cobertura": 0.5555555555555556,
+        "acierto_aceptadas": 0.7965517241379311
+      },
+      {
+        "speaker": "Ses03_M",
+        "n": 629,
+        "cobertura": 0.492845786963434,
+        "acierto_aceptadas": 0.7645161290322581
+      },
+      {
+        "speaker": "Ses04_F",
+        "n": 528,
+        "cobertura": 0.4640151515151515,
+        "acierto_aceptadas": 0.8612244897959184
+      },
+      {
+        "speaker": "Ses04_M",
+        "n": 503,
+        "cobertura": 0.6620278330019881,
+        "acierto_aceptadas": 0.7567567567567568
+      },
+      {
+        "speaker": "Ses05_F",
+        "n": 590,
+        "cobertura": 0.6033898305084746,
+        "acierto_aceptadas": 0.8342696629213483
+      },
+      {
+        "speaker": "Ses05_M",
+        "n": 651,
+        "cobertura": 0.8602150537634409,
+        "acierto_aceptadas": 0.7
+      }
+    ],
+    "contexto": [
+      {
+        "contexto": "guionizado",
+        "n": 2588,
+        "cobertura": 0.5838485316846986,
+        "acierto_aceptadas": 0.7504963600264726
+      },
+      {
+        "contexto": "improvisado",
+        "n": 2943,
+        "cobertura": 0.6642881413523616,
+        "acierto_aceptadas": 0.80306905370844
+      }
+    ],
+    "lado": [
+      {
+        "lado": "derecha",
+        "n": 2750,
+        "cobertura": 0.6043636363636363,
+        "acierto_aceptadas": 0.7539109506618532
+      },
+      {
+        "lado": "izquierda",
+        "n": 2781,
+        "cobertura": 0.6486875224739302,
+        "acierto_aceptadas": 0.8043237250554324
+      }
+    ],
+    "emoción": [
+      {
+        "emoción": "angry",
+        "n": 1103,
+        "cobertura": 0.6990027198549411,
+        "acierto_aceptadas": 0.8599221789883269
+      },
+      {
+        "emoción": "happy",
+        "n": 1636,
+        "cobertura": 0.6350855745721271,
+        "acierto_aceptadas": 0.7622714148219442
+      },
+      {
+        "emoción": "neutral",
+        "n": 1708,
+        "cobertura": 0.5292740046838408,
+        "acierto_aceptadas": 0.668141592920354
+      },
+      {
+        "emoción": "sad",
+        "n": 1084,
+        "cobertura": 0.6937269372693727,
+        "acierto_aceptadas": 0.8577127659574468
+      }
+    ]
+  },
+  "persistence": {
+    "action_classes": [
+      "sad",
+      "angry"
+    ],
+    "table": [
+      {
+        "modelo": "HuBERT + LR",
+        "regla": "1 turno, sin umbral",
+        "acciones": 2592,
+        "% turnos con acción": 0.46863135056951727,
+        "precisión de las acciones": 0.6354166666666666,
+        "falsas alarmas sobre neutral/happy": 0.3279320987654321,
+        "turnos sad/angry atendidos": 0.7530864197530864
+      },
+      {
+        "modelo": "HuBERT + LR",
+        "regla": "1 turno, con umbral",
+        "acciones": 1558,
+        "% turnos con acción": 0.28168504791177,
+        "precisión de las acciones": 0.7817715019255456,
+        "falsas alarmas sobre neutral/happy": 0.20410783055198972,
+        "turnos sad/angry atendidos": 0.5569272976680384
+      },
+      {
+        "modelo": "HuBERT + LR",
+        "regla": "2 turnos seguidos",
+        "acciones": 800,
+        "% turnos con acción": 0.1446393057313325,
+        "precisión de las acciones": 0.89,
+        "falsas alarmas sobre neutral/happy": 0.10625,
+        "turnos sad/angry atendidos": 0.3255601280292638
+      },
+      {
+        "modelo": "HuBERT + LR",
+        "regla": "3 turnos seguidos",
+        "acciones": 499,
+        "% turnos con acción": 0.09021876694991864,
+        "precisión de las acciones": 0.9078156312625251,
+        "falsas alarmas sobre neutral/happy": 0.08817635270541083,
+        "turnos sad/angry atendidos": 0.20713305898491083
+      },
+      {
+        "modelo": "Fusión temprana",
+        "regla": "1 turno, sin umbral",
+        "acciones": 2477,
+        "% turnos con acción": 0.4478394503706382,
+        "precisión de las acciones": 0.670569236980218,
+        "falsas alarmas sobre neutral/happy": 0.2951150585385547,
+        "turnos sad/angry atendidos": 0.7594878829446731
+      },
+      {
+        "modelo": "Fusión temprana",
+        "regla": "1 turno, con umbral",
+        "acciones": 1686,
+        "% turnos con acción": 0.3048273368287832,
+        "precisión de las acciones": 0.7758007117437722,
+        "falsas alarmas sobre neutral/happy": 0.20640569395017794,
+        "turnos sad/angry atendidos": 0.598079561042524
+      },
+      {
+        "modelo": "Fusión temprana",
+        "regla": "2 turnos seguidos",
+        "acciones": 898,
+        "% turnos con acción": 0.16235762068342072,
+        "precisión de las acciones": 0.8953229398663697,
+        "falsas alarmas sobre neutral/happy": 0.10022271714922049,
+        "turnos sad/angry atendidos": 0.3676268861454047
+      },
+      {
+        "modelo": "Fusión temprana",
+        "regla": "3 turnos seguidos",
+        "acciones": 565,
+        "% turnos con acción": 0.10215150967275358,
+        "precisión de las acciones": 0.9221238938053097,
+        "falsas alarmas sobre neutral/happy": 0.07256637168141593,
+        "turnos sad/angry atendidos": 0.23822588020118884
+      }
+    ],
+    "label_repeats_previous_turn": 0.848565965583174
+  }
+}

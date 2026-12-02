@@ -1,0 +1,68 @@
+{
+  "dataset": "iemocap",
+  "created": "2026-11-22T22:35:28",
+  "n_utterances_total": 10039,
+  "n_utterances_4class": 5531,
+  "label_counts": {
+    "neutral": 1708,
+    "happy": 1636,
+    "angry": 1103,
+    "sad": 1084
+  },
+  "speakers": [
+    "Ses01_F",
+    "Ses01_M",
+    "Ses02_F",
+    "Ses02_M",
+    "Ses03_F",
+    "Ses03_M",
+    "Ses04_F",
+    "Ses04_M",
+    "Ses05_F",
+    "Ses05_M"
+  ],
+  "features": {
+    "egemaps": {
+      "n": 5531,
+      "dim": 88,
+      "failures": 0
+    },
+    "hubert": {
+      "n": 5531,
+      "shape_per_utt": [
+        13,
+        768
+      ],
+      "failures": 0
+    },
+    "blendshapes": {
+      "n": 5531,
+      "dim": 105,
+      "failures": 0,
+      "no_face_any_frame": 89,
+      "face_ratio_mean": 0.8719
+    }
+  },
+  "params": {
+    "sample_rate": 16000,
+    "video_fps_sampled": 5,
+    "ssl_model": "facebook/hubert-base-ls960",
+    "seed": 42,
+    "limit": null
+  },
+  "timings_s": {
+    "egemaps_s": 0.1,
+    "ssl_s": 1.0,
+    "video_s": 4974.2
+  },
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "opensmile": "2.6.0",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.23.0",
+    "mediapipe": "1.2.3",
+    "cv2": "5.0.0"
+  }
+}

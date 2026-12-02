@@ -1,0 +1,161 @@
+{
+  "protocol": {
+    "name": "leave-one-speaker-out, 10 folds",
+    "test": "1 speaker",
+    "val": "dialogue partner (same session)",
+    "train": "8 speakers of the other 4 sessions",
+    "reference": "Antoniou et al., ICASSP 2023"
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "test_speaker": "Ses01_F",
+      "val_speaker": "Ses01_M",
+      "train_speakers": [
+        "Ses02_F",
+        "Ses02_M",
+        "Ses03_F",
+        "Ses03_M",
+        "Ses04_F",
+        "Ses04_M",
+        "Ses05_F",
+        "Ses05_M"
+      ]
+    },
+    {
+      "fold": 2,
+      "test_speaker": "Ses01_M",
+      "val_speaker": "Ses01_F",
+      "train_speakers": [
+        "Ses02_F",
+        "Ses02_M",
+        "Ses03_F",
+        "Ses03_M",
+        "Ses04_F",
+        "Ses04_M",
+        "Ses05_F",
+        "Ses05_M"
+      ]
+    },
+    {
+      "fold": 3,
+      "test_speaker": "Ses02_F",
+      "val_speaker": "Ses02_M",
+      "train_speakers": [
+        "Ses01_F",
+        "Ses01_M",
+        "Ses03_F",
+        "Ses03_M",
+        "Ses04_F",
+        "Ses04_M",
+        "Ses05_F",
+        "Ses05_M"
+      ]
+    },
+    {
+      "fold": 4,
+      "test_speaker": "Ses02_M",
+      "val_speaker": "Ses02_F",
+      "train_speakers": [
+        "Ses01_F",
+        "Ses01_M",
+        "Ses03_F",
+        "Ses03_M",
+        "Ses04_F",
+        "Ses04_M",
+        "Ses05_F",
+        "Ses05_M"
+      ]
+    },
+    {
+      "fold": 5,
+      "test_speaker": "Ses03_F",
+      "val_speaker": "Ses03_M",
+      "train_speakers": [
+        "Ses01_F",
+        "Ses01_M",
+        "Ses02_F",
+        "Ses02_M",
+        "Ses04_F",
+        "Ses04_M",
+        "Ses05_F",
+        "Ses05_M"
+      ]
+    },
+    {
+      "fold": 6,
+      "test_speaker": "Ses03_M",
+      "val_speaker": "Ses03_F",
+      "train_speakers": [
+        "Ses01_F",
+        "Ses01_M",
+        "Ses02_F",
+        "Ses02_M",
+        "Ses04_F",
+        "Ses04_M",
+        "Ses05_F",
+        "Ses05_M"
+      ]
+    },
+    {
+      "fold": 7,
+      "test_speaker": "Ses04_F",
+      "val_speaker": "Ses04_M",
+      "train_speakers": [
+        "Ses01_F",
+        "Ses01_M",
+        "Ses02_F",
+        "Ses02_M",
+        "Ses03_F",
+        "Ses03_M",
+        "Ses05_F",
+        "Ses05_M"
+      ]
+    },
+    {
+      "fold": 8,
+      "test_speaker": "Ses04_M",
+      "val_speaker": "Ses04_F",
+      "train_speakers": [
+        "Ses01_F",
+        "Ses01_M",
+        "Ses02_F",
+        "Ses02_M",
+        "Ses03_F",
+        "Ses03_M",
+        "Ses05_F",
+        "Ses05_M"
+      ]
+    },
+    {
+      "fold": 9,
+      "test_speaker": "Ses05_F",
+      "val_speaker": "Ses05_M",
+      "train_speakers": [
+        "Ses01_F",
+        "Ses01_M",
+        "Ses02_F",
+        "Ses02_M",
+        "Ses03_F",
+        "Ses03_M",
+        "Ses04_F",
+        "Ses04_M"
+      ]
+    },
+    {
+      "fold": 10,
+      "test_speaker": "Ses05_M",
+      "val_speaker": "Ses05_F",
+      "train_speakers": [
+        "Ses01_F",
+        "Ses01_M",
+        "Ses02_F",
+        "Ses02_M",
+        "Ses03_F",
+        "Ses03_M",
+        "Ses04_F",
+        "Ses04_M"
+      ]
+    }
+  ]
+}

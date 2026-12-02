@@ -1,0 +1,21 @@
+# Practica 3 - T8 Emocion en conversaciones multimodales
+# Instalar con:  pip install -r requirements.txt   (dentro del entorno virtual, ver README)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm
+jupyter
+ipykernel
+
+# Audio
+soundfile          # lectura de .wav
+imageio-ffmpeg     # trae su propio ffmpeg: decodifica el audio de los .mp4 sin instalar nada mas
+opensmile          # eGeMAPS v02
+torch              # CPU es suficiente
+transformers       # HuBERT / wav2vec2 preentrenados
+
+# Video
+opencv-python
+mediapipe          # Face Landmarker (blendshapes)

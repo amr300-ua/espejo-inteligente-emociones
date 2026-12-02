@@ -1,0 +1,17 @@
+# Datos con licencia restrictiva: NO se redistribuyen (IEMOCAP, RAVDESS)
+data/raw/
+# Features derivadas de esos datos: tampoco se suben
+data/features/
+# Predicciones por intervencion (incluyen etiquetas de IEMOCAP)
+data/predictions/
+# Modelos preentrenados (se descargan solos)
+data/models/
+
+# Entorno de Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Material del profesor (no se redistribuye)
+materiales/

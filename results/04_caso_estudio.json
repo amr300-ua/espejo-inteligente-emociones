@@ -1,0 +1,461 @@
+{
+  "created": "2026-11-30T14:29:38",
+  "data": {
+    "dataset": "RAVDESS",
+    "speaker": "Actor_01",
+    "n_clips": 28,
+    "per_class": {
+      "happy": 8,
+      "sad": 8,
+      "angry": 8,
+      "neutral": 4
+    },
+    "per_intensity": {
+      "normal": 16,
+      "strong": 12
+    }
+  },
+  "protocol": "10 IEMOCAP fold models rebuilt from results/02 (+ per-fold temperature), probabilities averaged; nothing tuned on RAVDESS",
+  "face_sizes": {
+    "face_px_src": 401.0,
+    "face_frac_src": 0.17448025173611112,
+    "face_px_ref": 43.666666666666664,
+    "face_frac_ref": 0.022161526938374913
+  },
+  "levels": [
+    {
+      "name": "D0",
+      "description": "original",
+      "res_scale": 1.0,
+      "canvas_scale": 1.0,
+      "jpeg_quality": null
+    },
+    {
+      "name": "D1",
+      "description": "menos resolución",
+      "res_scale": 0.10889443059019119,
+      "canvas_scale": 1.0,
+      "jpeg_quality": null
+    },
+    {
+      "name": "D2",
+      "description": "encuadre lejano",
+      "res_scale": 1.0,
+      "canvas_scale": 2.8059071743475426,
+      "jpeg_quality": null
+    },
+    {
+      "name": "D3",
+      "description": "tipo IEMOCAP (resolución + encuadre + compresión)",
+      "res_scale": 0.10889443059019119,
+      "canvas_scale": 2.8059071743475426,
+      "jpeg_quality": 20
+    }
+  ],
+  "case_study_D0": {
+    "eGeMAPS + LR (base)": {
+      "UA": 0.46875,
+      "UA_IC95": [
+        0.34375,
+        0.59375
+      ],
+      "acierto": 0.39285714285714285,
+      "aciertos": "11/28",
+      "acierto_IC95": [
+        0.2356568654157959,
+        0.5759095570340281
+      ],
+      "macro_F1": 0.36512180629827684,
+      "recall": {
+        "neutral": 1.0,
+        "alegría": 0.5,
+        "tristeza": 0.0,
+        "enfado": 0.375
+      },
+      "confianza_media": 0.48441269993782043
+    },
+    "HuBERT + LR": {
+      "UA": 0.53125,
+      "UA_IC95": [
+        0.34375,
+        0.6875
+      ],
+      "acierto": 0.5,
+      "aciertos": "14/28",
+      "acierto_IC95": [
+        0.32633127457293465,
+        0.6736687254270654
+      ],
+      "macro_F1": 0.48621794871794877,
+      "recall": {
+        "neutral": 0.75,
+        "alegría": 0.25,
+        "tristeza": 0.375,
+        "enfado": 0.75
+      },
+      "confianza_media": 0.5327968001365662
+    },
+    "Blendshapes + LR": {
+      "UA": 0.875,
+      "UA_IC95": [
+        0.78125,
+        0.96875
+      ],
+      "acierto": 0.8571428571428571,
+      "aciertos": "24/28",
+      "acierto_IC95": [
+        0.685101978364747,
+        0.9430099468025059
+      ],
+      "macro_F1": 0.8333333333333333,
+      "recall": {
+        "neutral": 1.0,
+        "alegría": 1.0,
+        "tristeza": 0.5,
+        "enfado": 1.0
+      },
+      "confianza_media": 0.5406597852706909
+    },
+    "Fusión temprana": {
+      "UA": 0.6875,
+      "UA_IC95": [
+        0.5625,
+        0.8125
+      ],
+      "acierto": 0.6428571428571429,
+      "aciertos": "18/28",
+      "acierto_IC95": [
+        0.4583030651442781,
+        0.7929417049226233
+      ],
+      "macro_F1": 0.6267857142857143,
+      "recall": {
+        "neutral": 1.0,
+        "alegría": 0.75,
+        "tristeza": 0.25,
+        "enfado": 0.75
+      },
+      "confianza_media": 0.6267129778862
+    },
+    "Fusión tardía": {
+      "UA": 0.75,
+      "UA_IC95": [
+        0.59375,
+        0.875
+      ],
+      "acierto": 0.7142857142857143,
+      "aciertos": "20/28",
+      "acierto_IC95": [
+        0.5294071156670428,
+        0.8474600394333092
+      ],
+      "macro_F1": 0.706845238095238,
+      "recall": {
+        "neutral": 1.0,
+        "alegría": 0.625,
+        "tristeza": 0.5,
+        "enfado": 0.875
+      },
+      "confianza_media": 0.5857746005058289
+    }
+  },
+  "ua_iemocap": {
+    "eGeMAPS + LR (base)": 0.5838860974868083,
+    "HuBERT + LR": 0.669063228615397,
+    "Blendshapes + LR": 0.4798989050258221,
+    "Fusión temprana": 0.7120382540570604,
+    "Fusión tardía": 0.6824178998026925
+  },
+  "normalisation": [
+    {
+      "modelo": "eGeMAPS + LR (base)",
+      "normalización": "como en IEMOCAP",
+      "UA": 0.46875,
+      "aciertos": "11/28"
+    },
+    {
+      "modelo": "eGeMAPS + LR (base)",
+      "normalización": "por hablante",
+      "UA": 0.5,
+      "aciertos": "12/28"
+    },
+    {
+      "modelo": "eGeMAPS + LR (base)",
+      "normalización": "global",
+      "UA": 0.25,
+      "aciertos": "8/28"
+    },
+    {
+      "modelo": "HuBERT + LR",
+      "normalización": "como en IEMOCAP",
+      "UA": 0.53125,
+      "aciertos": "14/28"
+    },
+    {
+      "modelo": "HuBERT + LR",
+      "normalización": "por hablante",
+      "UA": 0.5625,
+      "aciertos": "14/28"
+    },
+    {
+      "modelo": "HuBERT + LR",
+      "normalización": "global",
+      "UA": 0.25,
+      "aciertos": "8/28"
+    },
+    {
+      "modelo": "Blendshapes + LR",
+      "normalización": "como en IEMOCAP",
+      "UA": 0.875,
+      "aciertos": "24/28"
+    },
+    {
+      "modelo": "Blendshapes + LR",
+      "normalización": "por hablante",
+      "UA": 0.875,
+      "aciertos": "25/28"
+    },
+    {
+      "modelo": "Blendshapes + LR",
+      "normalización": "global",
+      "UA": 0.6875,
+      "aciertos": "18/28"
+    },
+    {
+      "modelo": "Fusión temprana",
+      "normalización": "como en IEMOCAP",
+      "UA": 0.6875,
+      "aciertos": "18/28"
+    },
+    {
+      "modelo": "Fusión temprana",
+      "normalización": "por hablante",
+      "UA": 0.6875,
+      "aciertos": "18/28"
+    },
+    {
+      "modelo": "Fusión temprana",
+      "normalización": "global",
+      "UA": 0.46875,
+      "aciertos": "15/28"
+    },
+    {
+      "modelo": "Fusión tardía",
+      "normalización": "como en IEMOCAP",
+      "UA": 0.75,
+      "aciertos": "20/28"
+    },
+    {
+      "modelo": "Fusión tardía",
+      "normalización": "por hablante",
+      "UA": 0.71875,
+      "aciertos": "19/28"
+    },
+    {
+      "modelo": "Fusión tardía",
+      "normalización": "global",
+      "UA": 0.46875,
+      "aciertos": "14/28"
+    }
+  ],
+  "uncertainty": [
+    {
+      "modelo": "HuBERT + LR",
+      "confianza media": 0.5327968001365662,
+      "acierto": 0.5,
+      "confianza − acierto": 0.03279680013656616,
+      "en IEMOCAP: confianza − acierto": 0.00992380248753566,
+      "conf. aciertos": 0.5561047196388245,
+      "conf. errores": 0.5094889402389526,
+      "umbral (IEMOCAP)": 0.641657468803386,
+      "se pronuncia": "8/28",
+      "acierto al pronunciarse": 0.625
+    },
+    {
+      "modelo": "Blendshapes + LR",
+      "confianza media": 0.5406597852706909,
+      "acierto": 0.8571428571428571,
+      "confianza − acierto": -0.3164830718721662,
+      "en IEMOCAP: confianza − acierto": 0.02853520145713634,
+      "conf. aciertos": 0.5643393397331238,
+      "conf. errores": 0.3985821604728699,
+      "umbral (IEMOCAP)": NaN,
+      "se pronuncia": NaN,
+      "acierto al pronunciarse": NaN
+    },
+    {
+      "modelo": "Fusión temprana",
+      "confianza media": 0.6267129778862,
+      "acierto": 0.6428571428571429,
+      "confianza − acierto": -0.016144164970942954,
+      "en IEMOCAP: confianza − acierto": 0.004995037937855051,
+      "conf. aciertos": 0.6562477946281433,
+      "conf. errores": 0.5735504031181335,
+      "umbral (IEMOCAP)": 0.6239779745083671,
+      "se pronuncia": "13/28",
+      "acierto al pronunciarse": 0.7692307692307693
+    },
+    {
+      "modelo": "Fusión tardía",
+      "confianza media": 0.5857746005058289,
+      "acierto": 0.7142857142857143,
+      "confianza − acierto": -0.12851111377988544,
+      "en IEMOCAP: confianza − acierto": 0.02081669680783027,
+      "conf. aciertos": 0.6065389513969421,
+      "conf. errores": 0.5338640809059143,
+      "umbral (IEMOCAP)": 0.6399247068379478,
+      "se pronuncia": "11/28",
+      "acierto al pronunciarse": 0.9090909090909091
+    }
+  ],
+  "degradation": [
+    {
+      "modelo": "Blendshapes + LR",
+      "nivel": "D0",
+      "UA": 0.875,
+      "UA IC 95 %": "0.78–0.97",
+      "aciertos": "24/28",
+      "p(correcta) media": 0.5252904295921326,
+      "Δ p(correcta) vs D0": 0.0,
+      "clips que empeoran": "—",
+      "p Wilcoxon (Holm)": NaN
+    },
+    {
+      "modelo": "Blendshapes + LR",
+      "nivel": "D1",
+      "UA": 0.78125,
+      "UA IC 95 %": "0.75–0.84",
+      "aciertos": "21/28",
+      "p(correcta) media": 0.5001755952835083,
+      "Δ p(correcta) vs D0": -0.025114765390753746,
+      "clips que empeoran": "17/28",
+      "p Wilcoxon (Holm)": 0.18844183534383774
+    },
+    {
+      "modelo": "Blendshapes + LR",
+      "nivel": "D2",
+      "UA": 0.8125,
+      "UA IC 95 %": "0.66–0.94",
+      "aciertos": "23/28",
+      "p(correcta) media": 0.5424008369445801,
+      "Δ p(correcta) vs D0": 0.017110440880060196,
+      "clips que empeoran": "11/28",
+      "p Wilcoxon (Holm)": 0.2185032069683075
+    },
+    {
+      "modelo": "Blendshapes + LR",
+      "nivel": "D3",
+      "UA": 0.59375,
+      "UA IC 95 %": "0.53–0.69",
+      "aciertos": "19/28",
+      "p(correcta) media": 0.49607378244400024,
+      "Δ p(correcta) vs D0": -0.029216602444648743,
+      "clips que empeoran": "18/28",
+      "p Wilcoxon (Holm)": 0.4117337465286255
+    },
+    {
+      "modelo": "Fusión temprana",
+      "nivel": "D0",
+      "UA": 0.6875,
+      "UA IC 95 %": "0.56–0.81",
+      "aciertos": "18/28",
+      "p(correcta) media": 0.5324777960777283,
+      "Δ p(correcta) vs D0": 0.0,
+      "clips que empeoran": "—",
+      "p Wilcoxon (Holm)": NaN
+    },
+    {
+      "modelo": "Fusión temprana",
+      "nivel": "D1",
+      "UA": 0.65625,
+      "UA IC 95 %": "0.53–0.78",
+      "aciertos": "17/28",
+      "p(correcta) media": 0.5141687989234924,
+      "Δ p(correcta) vs D0": -0.018309060484170914,
+      "clips que empeoran": "17/28",
+      "p Wilcoxon (Holm)": 0.4125543236732483
+    },
+    {
+      "modelo": "Fusión temprana",
+      "nivel": "D2",
+      "UA": 0.78125,
+      "UA IC 95 %": "0.66–0.91",
+      "aciertos": "21/28",
+      "p(correcta) media": 0.5389384627342224,
+      "Δ p(correcta) vs D0": 0.006460676435381174,
+      "clips que empeoran": "14/28",
+      "p Wilcoxon (Holm)": 1.0
+    },
+    {
+      "modelo": "Fusión temprana",
+      "nivel": "D3",
+      "UA": 0.75,
+      "UA IC 95 %": "0.62–0.88",
+      "aciertos": "20/28",
+      "p(correcta) media": 0.5340387225151062,
+      "Δ p(correcta) vs D0": 0.0015609328402206302,
+      "clips que empeoran": "14/28",
+      "p Wilcoxon (Holm)": 1.0
+    },
+    {
+      "modelo": "Fusión tardía",
+      "nivel": "D0",
+      "UA": 0.75,
+      "UA IC 95 %": "0.59–0.88",
+      "aciertos": "20/28",
+      "p(correcta) media": 0.529442310333252,
+      "Δ p(correcta) vs D0": 0.0,
+      "clips que empeoran": "—",
+      "p Wilcoxon (Holm)": NaN
+    },
+    {
+      "modelo": "Fusión tardía",
+      "nivel": "D1",
+      "UA": 0.71875,
+      "UA IC 95 %": "0.56–0.88",
+      "aciertos": "19/28",
+      "p(correcta) media": 0.5208598971366882,
+      "Δ p(correcta) vs D0": -0.008582388050854206,
+      "clips que empeoran": "14/28",
+      "p Wilcoxon (Holm)": 0.6321924924850464
+    },
+    {
+      "modelo": "Fusión tardía",
+      "nivel": "D2",
+      "UA": 0.78125,
+      "UA IC 95 %": "0.66–0.91",
+      "aciertos": "21/28",
+      "p(correcta) media": 0.5384482741355896,
+      "Δ p(correcta) vs D0": 0.00900594238191843,
+      "clips que empeoran": "10/28",
+      "p Wilcoxon (Holm)": 0.431317538022995
+    },
+    {
+      "modelo": "Fusión tardía",
+      "nivel": "D3",
+      "UA": 0.78125,
+      "UA IC 95 %": "0.66–0.91",
+      "aciertos": "21/28",
+      "p(correcta) media": 0.5231717824935913,
+      "Δ p(correcta) vs D0": -0.006270513869822025,
+      "clips que empeoran": "18/28",
+      "p Wilcoxon (Holm)": 0.7621390223503113
+    }
+  ],
+  "accuracy_by_intensity": {
+    "normal": {
+      "eGeMAPS (base)": 0.25,
+      "solo audio (HuBERT)": 0.4375,
+      "solo vídeo": 0.8125,
+      "fusión temprana": 0.625,
+      "fusión tardía": 0.6875
+    },
+    "strong": {
+      "eGeMAPS (base)": 0.5833333333333334,
+      "solo audio (HuBERT)": 0.5833333333333334,
+      "solo vídeo": 0.9166666666666666,
+      "fusión temprana": 0.6666666666666666,
+      "fusión tardía": 0.75
+    }
+  }
+}

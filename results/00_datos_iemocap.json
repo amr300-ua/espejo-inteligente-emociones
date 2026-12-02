@@ -1,0 +1,189 @@
+{
+  "dataset": "IEMOCAP",
+  "created": "2026-11-18T13:53:52",
+  "n_annotated_utterances": 10039,
+  "n_utterances_4class": 5531,
+  "matches_guideline_counts": true,
+  "label_counts": {
+    "neutral": 1708,
+    "happy": 1636,
+    "sad": 1084,
+    "angry": 1103
+  },
+  "raw_label_counts": {
+    "xxx": 2507,
+    "fru": 1849,
+    "neu": 1708,
+    "ang": 1103,
+    "sad": 1084,
+    "exc": 1041,
+    "hap": 595,
+    "sur": 107,
+    "fea": 40,
+    "oth": 3,
+    "dis": 2
+  },
+  "by_context": {
+    "improvised": {
+      "neutral": 1099,
+      "happy": 947,
+      "sad": 608,
+      "angry": 289
+    },
+    "scripted": {
+      "neutral": 609,
+      "happy": 689,
+      "sad": 476,
+      "angry": 814
+    }
+  },
+  "by_speaker": {
+    "Ses01_F": 528,
+    "Ses01_M": 557,
+    "Ses02_F": 481,
+    "Ses02_M": 542,
+    "Ses03_F": 522,
+    "Ses03_M": 629,
+    "Ses04_F": 528,
+    "Ses04_M": 503,
+    "Ses05_F": 590,
+    "Ses05_M": 651
+  },
+  "duration_s": {
+    "median": 3.58,
+    "p95": 11.06,
+    "share_over_max_audio": 0.0029
+  },
+  "annotator_agreement_mean": {
+    "neutral": 0.743,
+    "happy": 0.746,
+    "sad": 0.79,
+    "angry": 0.75
+  },
+  "files_missing": {
+    "audio": 0,
+    "video": 0
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "test_speaker": "Ses01_F",
+      "val_speaker": "Ses01_M",
+      "n_train": 4446,
+      "n_val": 557,
+      "n_test": 528,
+      "n_test_neutral": 171.0,
+      "n_test_happy": 132.0,
+      "n_test_sad": 78.0,
+      "n_test_angry": 147.0
+    },
+    {
+      "fold": 2,
+      "test_speaker": "Ses01_M",
+      "val_speaker": "Ses01_F",
+      "n_train": 4446,
+      "n_val": 528,
+      "n_test": 557,
+      "n_test_neutral": 213.0,
+      "n_test_happy": 146.0,
+      "n_test_sad": 116.0,
+      "n_test_angry": 82.0
+    },
+    {
+      "fold": 3,
+      "test_speaker": "Ses02_F",
+      "val_speaker": "Ses02_M",
+      "n_train": 4508,
+      "n_val": 542,
+      "n_test": 481,
+      "n_test_neutral": 135.0,
+      "n_test_happy": 166.0,
+      "n_test_sad": 113.0,
+      "n_test_angry": 67.0
+    },
+    {
+      "fold": 4,
+      "test_speaker": "Ses02_M",
+      "val_speaker": "Ses02_F",
+      "n_train": 4508,
+      "n_val": 481,
+      "n_test": 542,
+      "n_test_neutral": 227.0,
+      "n_test_happy": 161.0,
+      "n_test_sad": 84.0,
+      "n_test_angry": 70.0
+    },
+    {
+      "fold": 5,
+      "test_speaker": "Ses03_F",
+      "val_speaker": "Ses03_M",
+      "n_train": 4380,
+      "n_val": 629,
+      "n_test": 522,
+      "n_test_neutral": 130.0,
+      "n_test_happy": 128.0,
+      "n_test_sad": 172.0,
+      "n_test_angry": 92.0
+    },
+    {
+      "fold": 6,
+      "test_speaker": "Ses03_M",
+      "val_speaker": "Ses03_F",
+      "n_train": 4380,
+      "n_val": 522,
+      "n_test": 629,
+      "n_test_neutral": 190.0,
+      "n_test_happy": 158.0,
+      "n_test_sad": 133.0,
+      "n_test_angry": 148.0
+    },
+    {
+      "fold": 7,
+      "test_speaker": "Ses04_F",
+      "val_speaker": "Ses04_M",
+      "n_train": 4500,
+      "n_val": 503,
+      "n_test": 528,
+      "n_test_neutral": 76.0,
+      "n_test_happy": 185.0,
+      "n_test_sad": 62.0,
+      "n_test_angry": 205.0
+    },
+    {
+      "fold": 8,
+      "test_speaker": "Ses04_M",
+      "val_speaker": "Ses04_F",
+      "n_train": 4500,
+      "n_val": 528,
+      "n_test": 503,
+      "n_test_neutral": 182.0,
+      "n_test_happy": 118.0,
+      "n_test_sad": 81.0,
+      "n_test_angry": 122.0
+    },
+    {
+      "fold": 9,
+      "test_speaker": "Ses05_F",
+      "val_speaker": "Ses05_M",
+      "n_train": 4290,
+      "n_val": 651,
+      "n_test": 590,
+      "n_test_neutral": 221.0,
+      "n_test_happy": 159.0,
+      "n_test_sad": 132.0,
+      "n_test_angry": 78.0
+    },
+    {
+      "fold": 10,
+      "test_speaker": "Ses05_M",
+      "val_speaker": "Ses05_F",
+      "n_train": 4290,
+      "n_val": 590,
+      "n_test": 651,
+      "n_test_neutral": 163.0,
+      "n_test_happy": 283.0,
+      "n_test_sad": 113.0,
+      "n_test_angry": 92.0
+    }
+  ]
+}
