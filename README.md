@@ -5,6 +5,8 @@ Alejandro Martínez Riquelme · Jordi Blasco · Alejandro Parra — Tutor: José
 
 Servicio para un espejo inteligente que estima la **emoción expresada** (no la emoción real) en cada intervención de una conversación, combinando vídeo y audio, con estimación de la incertidumbre y abstención cuando la confianza es baja. Todo se procesa en local y solo se guardan *features*, nunca audio ni vídeo en bruto.
 
+**Póster (A2, PDF):** [`poster/Poster_T8_A2.pdf`](poster/Poster_T8_A2.pdf)
+
 ## Estructura
 
 ```
@@ -31,6 +33,7 @@ Practica3/
 │   └── models/     # modelo de MediaPipe (se descarga solo)
 ├── figures/        # figuras para el póster
 ├── results/        # resultados en JSON
+├── poster/         # póster final en PDF (A2)
 ├── requirements.txt              # dependencias (sin versión)
 ├── requirements-lock.txt         # versiones exactas con las que se obtuvieron los resultados
 └── README.md
